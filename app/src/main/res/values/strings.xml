@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Neutex AI</string>
+    <string name="welcome_title">Welcome to Neutex AI</string>
+    <string name="welcome_subtitle">Discover the power of artificial intelligence</string>
+
+    <!-- Feature Titles -->
+    <string name="text_to_image">Text to Image</string>
+    <string name="ai_chat">AI Chat Bot</string>
+    <string name="code_generator">Code Generator</string>
+    <string name="object_detection">Object Detection</string>
+    <string name="social_media">Social Media</string>
+    <string name="document_summarizer">Document Summarizer</string>
+    <string name="task_automation">Task Automation</string>
+    <string name="text_to_video">Text to Video</string>
+
+    <!-- Common Actions -->
+    <string name="generate">Generate</string>
+    <string name="download">Download</string>
+    <string name="share">Share</string>
+    <string name="copy">Copy</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+
+    <!-- Messages -->
+    <string name="loading">Loading...</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="try_again">Try Again</string>
+    <string name="no_internet">No internet connection</string>
+
+    <!-- Permissions -->
+    <string name="camera_permission_required">Camera permission is required to take photos</string>
+    <string name="storage_permission_required">Storage permission is required to save files</string>
+    <string name="microphone_permission_required">Microphone permission is required for voice input</string>
+</resources>

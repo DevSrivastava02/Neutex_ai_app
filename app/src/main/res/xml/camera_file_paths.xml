@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Camera photos -->
+    <files-path
+        name="camera_images"
+        path="camera/" />
+
+    <!-- Temporary camera files -->
+    <cache-path
+        name="camera_cache"
+        path="camera/" />
+
+    <!-- External camera directory -->
+    <external-files-path
+        name="external_camera"
+        path="DCIM/" />
+
+    <!-- Camera videos -->
+    <files-path
+        name="camera_videos"
+        path="camera/videos/" />
+
+    <!-- Captured photos for processing -->
+    <files-path
+        name="captured_photos"
+        path="captured/" />
+</paths>

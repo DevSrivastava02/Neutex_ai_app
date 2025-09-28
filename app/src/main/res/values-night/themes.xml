@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.NeutexAI" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- AppCompat Primary colors -->
+        <item name="colorPrimary">@color/neutex_primary</item>
+        <item name="colorPrimaryDark">@color/neutex_primary</item>
+        <item name="colorAccent">@color/neutex_secondary</item>
+
+        <!-- Dark theme background -->
+        <item name="android:colorBackground">@color/neutex_background</item>
+
+        <!-- Status bar for dark theme -->
+        <item name="android:statusBarColor">@color/neutex_background</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+
+        <!-- Text colors for dark theme -->
+        <item name="android:textColorPrimary">@color/neutex_on_background</item>
+        <item name="android:textColorSecondary">@color/neutex_on_surface</item>
+
+        <!-- Window settings -->
+        <item name="android:windowBackground">@color/neutex_background</item>
+    </style>
+</resources>

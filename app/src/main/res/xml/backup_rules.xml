@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Include user preferences -->
+    <include domain="sharedpref" path="." />
+
+    <!-- Include generated content -->
+    <include domain="file" path="generated/" />
+    <include domain="file" path="downloads/" />
+
+    <!-- Exclude sensitive data -->
+    <exclude domain="file" path="cache/" />
+    <exclude domain="file" path="temp/" />
+    <exclude domain="database" path="temp.db" />
+
+    <!-- Exclude large files to save backup space -->
+    <exclude domain="file" path="videos/" />
+</full-backup-content>
